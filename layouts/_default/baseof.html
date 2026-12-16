@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
+<meta name="description" content="{{ .Description | default .Site.Params.tagline }}">
+<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+<link rel="icon" href="{{ "images/mark.svg" | relURL }}" type="image/svg+xml">
+<style>:root{--accent:{{ .Site.Params.accent | safeCSS }};--ink:{{ .Site.Params.ink | safeCSS }};--paper:{{ .Site.Params.paper | safeCSS }};--highlight:{{ .Site.Params.highlight | safeCSS }}}</style>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="{{ .Site.Home.RelPermalink }}"><img src="{{ "images/mark.svg" | relURL }}" alt="" width="40" height="40"><span>ExE <strong>{{ .Site.Params.year }}</strong></span></a>
+<nav aria-label="Main navigation"><ul>{{ range .Site.RegularPages.ByWeight }}{{ if .Params.nav }}<li><a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Params.nav }}</a></li>{{ end }}{{ end }}</ul></nav></div></header>
+<main id="main">{{ block "main" . }}{{ end }}</main>
+<footer><div class="wrap footer-inner"><div><strong>{{ .Site.Title }}</strong><p>{{ .Site.Params.tagline }}</p>{{ with .Site.Params.host }}<p>Hosted by {{ . }}</p>{{ end }}</div><div>{{ with .Site.Params.contact }}<p><a href="mailto:{{ . }}">Contact the organisers</a></p>{{ end }}{{ with .Site.GetPage "/accessibility" }}<p><a href="{{ .RelPermalink }}">Accessibility &amp; conduct</a></p>{{ end }}{{ with .Site.Params.privacyURL }}<p><a href="{{ . }}">Privacy notice</a></p>{{ end }}</div></div></footer>
+</body></html>

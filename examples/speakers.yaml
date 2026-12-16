@@ -1,0 +1,8 @@
+# Fictional example; do not publish as real.
+people:
+  - name: "Example Researcher"
+    role: "Plenary speaker"
+    affiliation: "Example University"
+    bio: "A short research biography goes here."
+    # photo: "images/speakers/example.jpg"
+    # website: "https://example.org/"

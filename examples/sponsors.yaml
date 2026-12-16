@@ -1,0 +1,6 @@
+# Fictional example; do not publish as real.
+organisations:
+  - name: "Example Organisation"
+    tier: "Supporting sponsor"
+    # logo: "images/sponsors/example.svg"
+    # website: "https://example.org/"

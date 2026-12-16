@@ -1,0 +1,1 @@
+{{ define "main" }}<section class="page-head"><div class="wrap"><a class="crumb" href="{{ .Site.Home.RelPermalink }}">Home</a><p class="eyebrow">ExE {{ .Site.Params.year }}</p><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</div></section><article class="wrap page-body"><div class="prose">{{ .Content }}</div></article>{{ end }}

@@ -1,0 +1,10 @@
+# Illustrative only; not an agreed timetable.
+rows:
+  - day: "Day 1"
+    time: "09:00–09:15"
+    session: "Welcome"
+    room: "Main hall"
+  - day: "Day 1"
+    time: "09:15–10:00"
+    session: "Plenary"
+    room: "Main hall"

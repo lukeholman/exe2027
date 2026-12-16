@@ -1,0 +1,11 @@
+# Run from the project root. Supply a real CSV, not the illustrative example.
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args) != 1L) stop("Usage: Rscript scripts/programme_from_csv.R your-programme.csv")
+if (!requireNamespace("yaml", quietly = TRUE)) stop("Install the yaml package first.")
+x <- read.csv(args[1], colClasses = "character", check.names = FALSE, na.strings = NULL, fileEncoding = "UTF-8")
+fields <- c("day", "time", "session", "room")
+if (!all(fields %in% names(x))) stop("Required columns: ", paste(fields, collapse = ", "))
+if (anyNA(x[fields]) || any(!nzchar(trimws(x$day))) || any(!nzchar(trimws(x$session)))) stop("Missing required values")
+rows <- lapply(seq_len(nrow(x)), function(i) as.list(x[i, fields, drop = FALSE]))
+yaml::write_yaml(list(rows = rows), "data/programme.yaml")
+message("Updated data/programme.yaml")
