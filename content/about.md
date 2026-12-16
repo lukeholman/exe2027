@@ -13,9 +13,13 @@ The conference focuses on evolutionary biology in ecological contexts.
 
 ## Organising committee
 
-The 2027 organising team will be listed once confirmed.
+Lizy Mittel (University of Edinburgh)
+Simon Evans (ARIA)
+Dan Nussey (University of Edinburgh)
+Luke Holman (Edinburgh Napier University)
+Davide Dominoni (University of Glasgow)
 
-## Previous meeting
+## Last year's meeting
 
 Explore the [2026 conference website](https://sites.exeter.ac.uk/exe/).
 
